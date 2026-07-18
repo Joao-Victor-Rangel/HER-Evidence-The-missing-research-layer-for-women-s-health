@@ -12,6 +12,7 @@ dist/
 # Env
 .env
 .env.local
+.env.example
 
 # Caches (not the checked-in snapshot/benchmark outputs themselves)
 data/snapshots/_cache/
