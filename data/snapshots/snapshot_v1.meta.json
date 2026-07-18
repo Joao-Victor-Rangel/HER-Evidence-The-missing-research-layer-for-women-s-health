@@ -1,0 +1,9 @@
+{
+  "built_at": "2026-07-18T20:22:32.948130+00:00",
+  "record_count": 247,
+  "error_count": 0,
+  "errors": [],
+  "extractor_version": "det-1.0.0",
+  "score_version": "1.0.0",
+  "source": "ClinicalTrials.gov API v2"
+}

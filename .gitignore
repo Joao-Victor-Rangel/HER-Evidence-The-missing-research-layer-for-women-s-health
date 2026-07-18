@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Env
+.env
+.env.local
+
+# Caches (not the checked-in snapshot/benchmark outputs themselves)
+data/snapshots/_cache/
+data/snapshots/_llm_cache/
+
+# OS
+.DS_Store
+Thumbs.db

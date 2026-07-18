@@ -1,0 +1,95 @@
+{
+  "benchmark_version": "1.0.0",
+  "record_count": 50,
+  "overlap_record_count": 18,
+  "seed": 42,
+  "is_sample_data": true,
+  "runs": [
+    {
+      "run": "baseline_deterministic",
+      "status": "complete",
+      "per_field": {
+        "menstrual_phase_reported": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.667
+        },
+        "contraceptive_use_reported": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "menopause_reported": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "pregnancy_reported": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "lactation_reported": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "hormone_therapy_reported": {
+          "precision": 1.0,
+          "recall": 0.875,
+          "f1": 0.933
+        }
+      },
+      "macro_f1": 0.933,
+      "exact_status_match": 0.988,
+      "evidence_span_precision": 1.0,
+      "citation_faithfulness": 1.0,
+      "abstention_rate": 0.785,
+      "avg_latency_ms": 0.73,
+      "est_cost_usd_per_record": 0.0,
+      "record_count": 50
+    },
+    {
+      "run": "llm_pass_b",
+      "status": "pending",
+      "note": "requires OPENAI_API_KEY; not configured in this environment"
+    },
+    {
+      "run": "llm_verified_pass_c",
+      "status": "pending",
+      "note": "requires OPENAI_API_KEY; not configured in this environment"
+    }
+  ],
+  "per_field": {
+    "menstrual_phase_reported": {
+      "precision": 1.0,
+      "recall": 0.5,
+      "f1": 0.667
+    },
+    "contraceptive_use_reported": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "menopause_reported": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "pregnancy_reported": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "lactation_reported": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "hormone_therapy_reported": {
+      "precision": 1.0,
+      "recall": 0.875,
+      "f1": 0.933
+    }
+  }
+}
